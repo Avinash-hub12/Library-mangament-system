@@ -1,0 +1,80 @@
+body{
+    background-image: url(https://ninjasfiles.s3.amazonaws.com/asset_0000000000002644_1709089520_download.jpg);
+    text-align: center;
+    color: white;    
+}
+nav{
+   background-color: rgb(35, 54, 54);
+   padding: 10px;
+
+}
+a{
+  margin: 0px 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+
+}
+table{
+    border: 3px solid white;
+    width: 50%;
+    height: 30%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    padding: 5%;
+    background-color: lightslategray;
+}
+th
+{
+    background-color: lightcoral;
+    color: white;
+
+}
+td{
+     border: 1px solid white;
+     border-collapse: collapse
+    margin: 0 auto;
+    
+}
+
+.book {
+
+  border: 2px solid #3498db;
+
+  border-radius: 10px;
+
+  padding: 10px;
+
+  margin: 20px;
+
+  background-color: rgb(255, 255, 255);
+
+  display: inline-block;
+
+}
+
+.book-title {
+
+  color: #333;
+
+  font-size: 20px;
+
+}
+
+.book-author {
+
+  color: #555;
+
+  font-size: 16px;
+
+}
+
+.book-stock {
+
+  color: #27ae60;
+
+  font-size: 14px;
+
+  margin-top: 5px;
+
+}
